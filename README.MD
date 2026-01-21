@@ -16,7 +16,7 @@
 ## 支持的音频格式
 
 - `.mp3` - MP3 音频文件
-- [.flac](file://d:\拐杖\music-backend\music_files\Ceui%20(セイ)%20-%20今、歩き出す君へ。%20(献给此刻迈步前行的你。).flac) - FLAC 无损音频文件
+- `FLAC` - 无损音频文件
 - `.m4a` - M4A 音频文件
 - `.wav` - WAV 音频文件
 - `.ogg` - OGG 音频文件
